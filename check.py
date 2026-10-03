@@ -130,6 +130,12 @@ def main():
         same(f"pscore {y} countries", len(t), r["countries"]); same("p10", quantile(p, 0.1), r["p10"], 1e-8); same("median", quantile(p, 0.5), r["median"], 1e-8); same("p90", quantile(p, 0.9), r["p90"], 1e-8); same("positive", 100 * sum(x > 0 for x in p) / len(p), r["share_positive_pct"], 1e-8)
         big = [o for o in t if o["reported"] >= 100]
         exp[f"countries_with_100_reported_{y}"] = len(big); exp[f"excess_above_reported_{y}"] = sum(o["excess_trend"] > o["reported"] for o in big); exp[f"excess_below_zero_{y}"] = sum(o["excess_trend"] < 0 for o in t); exp[f"median_ratio_{y}"] = quantile([o["ratio"] for o in big], 0.5)
+    tp = table("top_excess"); eq("top rows", len(tp), 15)
+    for y in YEARS:
+        t = sorted(((o["excess_trend"], k[0]) for k, o in res.items() if k[1] == y), key=lambda x: (-x[0], x[1]))[:5]; rows_y = [r for r in tp if int(r["year"]) == y]
+        for j, (r, (ex, iso)) in enumerate(zip(rows_y, t), start=1):
+            eq(f"top {y} {j}", r["iso3c"], iso); same("rank", j, r["rank"]); same("excess", ex, r["excess_trend"], 1e-8); same("reported", res[(iso, y)]["reported"], r["reported"], 1e-8); same("ratio", res[(iso, y)]["ratio"], r["ratio"], 1e-8); eq("name", r["country"], names[iso])
+        exp[f"top5_share_of_excess_{y}_pct"] = 100 * sum(x[0] for x in t) / sum(o["excess_trend"] for k, o in res.items() if k[1] == y)
     eq("summary keys", sorted(sm), sorted(exp))
     for k, v in exp.items():
         same(f"summary {k}", v, sm[k], 1e-8)

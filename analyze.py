@@ -1,7 +1,7 @@
 """Steps 2-4: audit the data, estimate each country's excess deaths in 2020, 2021 and 2022, and set them against the official COVID-19 death counts.
 
     ./venv/bin/python analyze.py
-        -> results/audit.csv  coverage.csv  excluded.csv  countries.csv  pooled.csv  pscores.csv  summary.csv
+        -> results/audit.csv  coverage.csv  excluded.csv  countries.csv  pooled.csv  pscores.csv  top_excess.csv  summary.csv
 
 All-cause deaths come from the World Mortality Dataset, weekly or monthly. A country-year is complete if it has all 12 months, or weeks 1 to 52 (or 53) with none missing.
 A country is eligible in a year if that year is complete, it can be matched to a Johns Hopkins country, and it has at least four complete baseline years among 2015 to 2019, including 2019.
@@ -84,6 +84,9 @@ def main():
         t = c[c["year"] == y]; big = t[t["reported"] >= 100]
         ps.append({"year": y, "countries": len(t), "p10": t["p_score"].quantile(0.1), "median": t["p_score"].median(), "p90": t["p_score"].quantile(0.9), "share_positive_pct": 100 * (t["p_score"] > 0).mean()})
         summ[f"countries_with_100_reported_{y}"] = len(big); summ[f"excess_above_reported_{y}"] = int((big["excess_trend"] > big["reported"]).sum()); summ[f"excess_below_zero_{y}"] = int((t["excess_trend"] < 0).sum()); summ[f"median_ratio_{y}"] = float(big["ratio"].median())
+    tops = pd.concat([t.sort_values(["excess_trend", "iso3c"], ascending=[False, True]).head(5)[["year", "iso3c", "country", "excess_trend", "reported", "ratio"]].assign(rank=range(1, 6)) for _, t in c.groupby("year")]); tops.to_csv(R / "top_excess.csv", index=False)
+    for y in YEARS:
+        summ[f"top5_share_of_excess_{y}_pct"] = 100 * tops[tops["year"] == y]["excess_trend"].sum() / c[c["year"] == y]["excess_trend"].sum()
     pd.DataFrame(ps).to_csv(R / "pscores.csv", index=False); pd.DataFrame(list(summ.items()), columns=["key", "value"]).to_csv(R / "summary.csv", index=False)
     for f in ("audit", "pooled", "pscores", "summary"):
         print("==", f); print(pd.read_csv(R / f"{f}.csv").round(3).to_string(index=False))
