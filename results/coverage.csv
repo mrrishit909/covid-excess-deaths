@@ -1,0 +1,129 @@
+iso3c,country,unit,baseline_years,matched_to_jhu,eligible_2020,eligible_2021,eligible_2022
+ABW,Aruba,monthly,5,False,False,False,False
+ALB,Albania,monthly,5,True,True,True,True
+AND,Andorra,monthly,5,True,True,True,False
+ARE,United Arab Emirates,monthly,2,True,False,False,False
+ARG,Argentina,monthly,5,True,True,True,True
+ARM,Armenia,monthly,5,True,True,True,True
+ATG,Antigua and Barbuda,monthly,5,True,True,True,False
+AUS,Australia,weekly,5,True,True,True,True
+AUT,Austria,weekly,5,True,True,True,True
+AZE,Azerbaijan,monthly,5,True,True,True,True
+BEL,Belgium,weekly,5,True,True,True,True
+BGR,Bulgaria,weekly,5,True,True,True,True
+BHS,Bahamas,monthly,5,True,True,True,False
+BIH,Bosnia,monthly,5,True,True,True,True
+BLR,Belarus,monthly,5,True,True,True,True
+BLZ,Belize,monthly,5,True,True,True,True
+BMU,Bermuda,monthly,5,False,False,False,False
+BOL,Bolivia,monthly,5,True,True,True,False
+BRA,Brazil,monthly,5,True,True,True,True
+BRB,Barbados,monthly,5,True,True,True,True
+BRN,Brunei,monthly,5,True,True,True,True
+BTN,Bhutan,monthly,1,True,False,False,False
+BWA,Botswana,monthly,5,True,True,True,True
+CAN,Canada,weekly,5,True,True,True,True
+CHE,Switzerland,weekly,5,True,True,True,True
+CHL,Chile,weekly,4,True,True,True,True
+COL,Colombia,weekly,5,True,True,True,True
+CPV,Cabo Verde,monthly,5,True,True,True,True
+CRI,Costa Rica,monthly,5,True,True,True,True
+CUB,Cuba,monthly,5,True,True,True,True
+CYP,Cyprus,weekly,5,True,True,True,True
+CZE,Czechia,weekly,5,True,True,True,True
+DEU,Germany,weekly,5,True,True,True,True
+DNK,Denmark,weekly,5,True,True,True,True
+DOM,Dominican Republic,monthly,5,True,True,True,True
+DZA,Algeria,monthly,2,True,False,False,False
+ECU,Ecuador,weekly,5,True,True,True,True
+EGY,Egypt,monthly,5,True,True,True,True
+ESP,Spain,weekly,5,True,True,True,True
+EST,Estonia,weekly,5,True,True,True,True
+FIN,Finland,weekly,5,True,True,True,True
+FJI,Fiji,monthly,0,True,False,False,False
+FRA,France,weekly,5,True,True,True,True
+FRO,Faroe Islands,monthly,5,False,False,False,False
+GBR,United Kingdom,weekly,5,True,True,True,True
+GEO,Georgia,monthly,5,True,True,True,True
+GIB,Gibraltar,monthly,5,False,False,False,False
+GLP,Guadeloupe,weekly,5,False,False,False,False
+GRC,Greece,weekly,5,True,True,True,True
+GRL,Greenland,monthly,5,False,False,False,False
+GTM,Guatemala,weekly,5,True,True,True,True
+GUF,French Guiana,weekly,5,False,False,False,False
+HKG,Hong Kong,monthly,5,False,False,False,False
+HRV,Croatia,weekly,5,True,True,True,True
+HUN,Hungary,weekly,5,True,True,True,True
+IRL,Ireland,weekly,5,True,True,True,True
+IRN,Iran,weekly,5,True,True,True,False
+ISL,Iceland,weekly,5,True,True,True,True
+ISR,Israel,weekly,5,True,True,True,True
+ITA,Italy,weekly,5,True,True,True,True
+JAM,Jamaica,monthly,5,True,True,True,True
+JOR,Jordan,monthly,4,True,True,True,True
+JPN,Japan,monthly,5,True,True,True,True
+KAZ,Kazakhstan,monthly,5,True,True,True,True
+KGZ,Kyrgyzstan,monthly,5,True,True,True,True
+KNA,Saint Kitts and Nevis,monthly,4,True,True,True,True
+KOR,South Korea,weekly,5,True,True,True,True
+KOS,Kosovo,monthly,5,True,True,True,True
+KWT,Kuwait,monthly,5,True,True,True,True
+LBN,Lebanon,monthly,5,True,True,True,False
+LIE,Liechtenstein,monthly,5,True,True,True,True
+LTU,Lithuania,weekly,5,True,True,True,True
+LUX,Luxembourg,weekly,5,True,True,True,True
+LVA,Latvia,weekly,5,True,True,True,True
+MAC,Macao,monthly,5,False,False,False,False
+MCO,Monaco,monthly,5,True,True,True,True
+MDA,Moldova,monthly,5,True,True,True,True
+MDV,Maldives,monthly,5,True,True,True,True
+MEX,Mexico,weekly,5,True,True,True,True
+MKD,North Macedonia,monthly,5,True,True,True,True
+MLT,Malta,weekly,5,True,True,True,True
+MNE,Montenegro,weekly,5,True,True,True,False
+MNG,Mongolia,monthly,5,True,True,True,True
+MTQ,Martinique,weekly,5,False,False,False,False
+MUS,Mauritius,monthly,5,True,True,True,True
+MYS,Malaysia,monthly,5,True,True,True,True
+MYT,Mayotte,weekly,5,False,False,False,False
+NAM,Namibia,monthly,5,True,True,True,False
+NCL,New Caledonia,monthly,5,False,False,False,False
+NIC,Nicaragua,monthly,5,True,True,True,True
+NLD,Netherlands,weekly,5,True,True,True,True
+NOR,Norway,weekly,5,True,True,True,True
+NZL,New Zealand,weekly,5,True,True,True,True
+OMN,Oman,monthly,5,True,True,True,True
+PAN,Panama,monthly,5,True,True,False,False
+PER,Peru,weekly,3,True,False,False,False
+PHL,Philippines,monthly,5,True,True,True,True
+POL,Poland,weekly,5,True,True,True,True
+PRI,Puerto Rico,weekly,5,False,False,False,False
+PRT,Portugal,weekly,5,True,True,True,True
+PRY,Paraguay,monthly,5,True,True,True,True
+PSE,Palestine,monthly,2,True,False,False,False
+PYF,French Polynesia,monthly,5,False,False,False,False
+QAT,Qatar,monthly,5,True,True,True,True
+REU,Réunion,weekly,5,False,False,False,False
+ROU,Romania,weekly,5,True,True,True,True
+RUS,Russia,monthly,5,True,True,True,True
+SGP,Singapore,monthly,5,True,True,True,True
+SLV,El Salvador,monthly,5,True,False,False,False
+SMR,San Marino,monthly,5,True,True,True,True
+SRB,Serbia,monthly,5,True,True,True,True
+SUR,Suriname,monthly,5,True,True,True,True
+SVK,Slovakia,weekly,5,True,True,True,True
+SVN,Slovenia,weekly,5,True,True,True,True
+SWE,Sweden,weekly,5,True,True,True,True
+SYC,Seychelles,monthly,5,True,True,True,True
+THA,Thailand,monthly,5,True,True,True,True
+TJK,Tajikistan,monthly,5,True,True,True,True
+TRA,Transnistria,monthly,3,False,False,False,False
+TUN,Tunisia,monthly,5,True,True,True,True
+TUR,Turkey,monthly,5,True,True,True,True
+TWN,Taiwan,monthly,5,True,True,True,True
+UKR,Ukraine,monthly,5,True,True,True,False
+URY,Uruguay,monthly,5,True,True,True,True
+USA,United States,weekly,4,True,True,True,True
+UZB,Uzbekistan,monthly,5,True,True,True,True
+VCT,Saint Vincent and the Grenadines,monthly,5,True,True,True,False
+ZAF,South Africa,weekly,5,True,True,True,True

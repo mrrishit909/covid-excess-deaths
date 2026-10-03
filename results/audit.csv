@@ -1,0 +1,15 @@
+check,value
+rows in the World Mortality file,34626
+"rows with year 0 (Fiji, dropped)",12
+countries and territories,128
+with weekly data,52
+with monthly data,76
+with all five baseline years complete,117
+with four complete baseline years including 2019,4
+not matched to a JHU country,16
+eligible in 2020,105
+eligible in 2021,104
+eligible in 2022,94
+eligible in all three years (the common panel),94
+never eligible,23
+JHU country or region names,201
