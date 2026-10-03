@@ -1,0 +1,23 @@
+{
+  "pulled": "2026-10-03",
+  "files": {
+    "world_mortality.csv": {
+      "url": "https://raw.githubusercontent.com/akarlinsky/world_mortality/main/world_mortality.csv",
+      "bytes": 1132695,
+      "rows": 34626,
+      "sha256": "0e64cb7b8c2effb77994c0d23beddcae04725b6745f51b605b595a13768a582c"
+    },
+    "jhu_deaths_global.csv": {
+      "url": "https://raw.githubusercontent.com/CSSEGISandData/COVID-19/master/csse_covid_19_data/csse_covid_19_time_series/time_series_covid19_deaths_global.csv",
+      "bytes": 1255258,
+      "rows": 289,
+      "sha256": "4e87757a3e059c45650a1e1856614f8e339ee3c70653c378a7ba6f7b0ee8c72e"
+    },
+    "jhu_lookup.csv": {
+      "url": "https://raw.githubusercontent.com/CSSEGISandData/COVID-19/master/csse_covid_19_data/UID_ISO_FIPS_LookUp_Table.csv",
+      "bytes": 416410,
+      "rows": 4321,
+      "sha256": "80bbd734ae7547dac8915d0960d01f43975c817bcddebebd19c026718a1368db"
+    }
+  }
+}
